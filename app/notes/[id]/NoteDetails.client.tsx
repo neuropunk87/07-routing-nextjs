@@ -23,7 +23,7 @@ const NoteDetailsClient = () => {
   if (error || !note) return <p>Something went wrong.</p>;
 
   return (
-    <>
+    <section className={css.wrapper}>
       <button
         className={css.backBtn}
         onClick={() => {
@@ -42,7 +42,7 @@ const NoteDetailsClient = () => {
           <p className={css.date}>{note.updatedAt ?? note.createdAt}</p>
         </div>
       </div>
-    </>
+    </section>
   );
 };
 
